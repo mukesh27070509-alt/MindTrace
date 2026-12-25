@@ -78,11 +78,11 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    Row(
+                    const Row(
                       children: [
-                        const AcademyEmblem(size: 32),
-                        const SizedBox(width: 10),
-                        const Text(
+                        AcademyEmblem(size: 32),
+                        SizedBox(width: 10),
+                        Text(
                           AppConfig.appName,
                           style: TextStyle(
                             fontSize: 16,
