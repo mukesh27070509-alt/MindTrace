@@ -47,6 +47,12 @@ jobs:
       - name: Run unit tests
         run: flutter test
 
+      - name: Ensure Android Gradle wrapper exists
+        run: |
+          if [ ! -f android/gradlew ]; then
+            flutter create --platforms=android --org com.mindtrace --project-name mindtrace .
+          fi
+
       - name: Build release APK
         run: flutter build apk --release
 
