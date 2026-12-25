@@ -8,7 +8,8 @@ import 'package:mindtrace/features/profile/profile_screen.dart';
 import 'package:mindtrace/providers/academy_providers.dart';
 
 final routerProvider = Provider<GoRouter>((ref) {
-  final onboardingCompleted = ref.read(academyProvider).profile.onboardingCompleted;
+  final onboardingCompleted =
+      ref.read(academyProvider).profile.onboardingCompleted;
 
   return GoRouter(
     initialLocation: onboardingCompleted ? '/' : '/onboarding',

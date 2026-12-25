@@ -134,9 +134,8 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
                     Expanded(
                       flex: 2,
                       child: ElevatedButton(
-                        onPressed: _step < 2
-                            ? () => setState(() => _step++)
-                            : _finish,
+                        onPressed:
+                            _step < 2 ? () => setState(() => _step++) : _finish,
                         child: Text(
                           _step < 2 ? 'Continue' : 'Enter the Academy',
                         ),

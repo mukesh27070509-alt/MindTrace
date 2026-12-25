@@ -30,7 +30,8 @@ class HomeScreen extends ConsumerWidget {
     final rankProgress = AcademyRank.progressInCurrentRank(profile.totalXp);
     final xpRemaining = AcademyRank.xpToNextRank(profile.totalXp);
 
-    final dailyMission = state.missions.isNotEmpty ? state.missions.first : null;
+    final dailyMission =
+        state.missions.isNotEmpty ? state.missions.first : null;
     final unlockedAchievements =
         state.achievements.where((a) => a.unlocked).toList();
 
@@ -249,7 +250,8 @@ class HomeScreen extends ConsumerWidget {
                   SizedBox(
                     width: double.infinity,
                     child: ElevatedButton.icon(
-                      onPressed: () => context.push('/mission/${dailyMission.id}'),
+                      onPressed: () =>
+                          context.push('/mission/${dailyMission.id}'),
                       icon: const Icon(Icons.play_arrow_rounded),
                       label: const Text('Continue Training'),
                     ),

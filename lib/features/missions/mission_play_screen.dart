@@ -432,7 +432,8 @@ class _MissionPlayScreenState extends ConsumerState<MissionPlayScreen> {
         SizedBox(
           width: double.infinity,
           child: ElevatedButton(
-            onPressed: _canSubmit(mission) ? () => _submitMission(mission) : null,
+            onPressed:
+                _canSubmit(mission) ? () => _submitMission(mission) : null,
             child: const Text('Submit Answer'),
           ),
         ),

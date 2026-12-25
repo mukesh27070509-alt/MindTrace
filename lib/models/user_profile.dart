@@ -76,7 +76,8 @@ class UserProfile {
       totalXp: (json['totalXp'] as num?)?.toInt() ?? 0,
       streakDays: (json['streakDays'] as num?)?.toInt() ?? 0,
       onboardingCompleted: json['onboardingCompleted'] as bool? ?? false,
-      lastActiveDate: DateTime.tryParse(json['lastActiveDate'] as String? ?? ''),
+      lastActiveDate:
+          DateTime.tryParse(json['lastActiveDate'] as String? ?? ''),
     );
   }
 }

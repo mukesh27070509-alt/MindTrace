@@ -59,8 +59,7 @@ class _MissionsScreenState extends ConsumerState<MissionsScreen> {
                   child: ChoiceChip(
                     label: const Text('All'),
                     selected: _selectedCategory == null,
-                    onSelected: (_) =>
-                        setState(() => _selectedCategory = null),
+                    onSelected: (_) => setState(() => _selectedCategory = null),
                   ),
                 ),
                 ...MissionCategory.values.map((cat) {

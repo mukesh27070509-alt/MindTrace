@@ -107,7 +107,8 @@ class MindtraceAiCoachService implements AiCoachProvider {
 
     if (lower.contains('plan') || lower.contains('daily')) {
       return AiCoachResponse(
-        text: 'Daily Plan for ${profile.name} (${profile.dailyTargetMinutes} min):\n'
+        text:
+            'Daily Plan for ${profile.name} (${profile.dailyTargetMinutes} min):\n'
             '1. Warm-up (3 min): Scan your room and list 5 details you rarely notice.\n'
             '2. Core Mission (5 min): Train ${focusSkill.label} to balance your skill profile.\n'
             '3. Reflection (3 min): Log one moment where you paused before reacting in your Journal.',
@@ -157,7 +158,8 @@ class MindtraceAiCoachService implements AiCoachProvider {
           '${focusSkill.label}. Would you like a 15-minute daily plan, a communication drill, '
           'or a custom mission generated from your topic?',
       isDemoMode: true,
-      suggestedMissionId: focusSkill == SkillType.communicator ? 'm003' : 'm002',
+      suggestedMissionId:
+          focusSkill == SkillType.communicator ? 'm003' : 'm002',
     );
   }
 

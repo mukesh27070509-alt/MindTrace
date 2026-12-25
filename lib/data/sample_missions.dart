@@ -28,7 +28,12 @@ const List<Mission> kSampleMissions = [
       ),
       MissionQuestion(
         prompt: 'Which object rested on the left side of the desk?',
-        options: ['A red mug', 'A stack of books', 'A brass key', 'A blue folder'],
+        options: [
+          'A red mug',
+          'A stack of books',
+          'A brass key',
+          'A blue folder',
+        ],
         correctIndex: 0,
         explanation:
             'A crimson/red coffee mug stood on the left side of the desk near the lamp.',
